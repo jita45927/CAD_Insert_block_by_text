@@ -1,0 +1,24 @@
+# 临时文件
+*.tmp
+*.bak
+*.~*
+
+# 编辑器备份
+*.swp
+*.swo
+*~
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# AutoCAD 临时文件
+*.ac$
+*.dwg$
+*.dwl
+*.dwl2
+*.log
+
+# VS Code 用户配置（保留 settings.json）
+.vscode/launch.json
